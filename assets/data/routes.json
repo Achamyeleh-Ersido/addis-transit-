@@ -1,0 +1,193 @@
+{
+  "meta": {
+    "city": "Addis Ababa",
+    "currency": "ETB",
+    "lastUpdated": "2026-08-01",
+    "note": "Sample dataset for demo — verify fares with operators before travel."
+  },
+  "operators": [
+    {
+      "id": "anbessa",
+      "name": "Anbessa",
+      "type": "bus",
+      "description": "City bus service operated by Anbessa City Bus Service Enterprise",
+      "baseFare": 10,
+      "farePerKm": 2.5,
+      "color": "#006B3F"
+    },
+    {
+      "id": "sheger",
+      "name": "Sheger",
+      "type": "bus",
+      "description": "Sheger Bus — newer fleet serving major corridors",
+      "baseFare": 12,
+      "farePerKm": 3.0,
+      "color": "#1E88E5"
+    },
+    {
+      "id": "higer",
+      "name": "Higer (Minibus)",
+      "type": "minibus",
+      "description": "Blue-and-white shared minibuses — route numbers on windshield",
+      "baseFare": 15,
+      "farePerKm": 4.0,
+      "color": "#1565C0"
+    }
+  ],
+  "stops": [
+    { "id": "piassa", "name": "Piassa", "area": "Arada" },
+    { "id": "meskel", "name": "Meskel Square", "area": "Kirkos" },
+    { "id": "merkato", "name": "Merkato", "area": "Addis Ketema" },
+    { "id": "bole", "name": "Bole", "area": "Bole" },
+    { "id": "bole_airport", "name": "Bole International Airport", "area": "Bole" },
+    { "id": "kazanchis", "name": "Kazanchis", "area": "Kirkos" },
+    { "id": "mexico", "name": "Mexico (Megenagna)", "area": "Yeka" },
+    { "id": "cmc", "name": "CMC", "area": "Yeka" },
+    { "id": "sarbet", "name": "Sar Bet", "area": "Kolfe Keranio" },
+    { "id": "summit", "name": "Summit", "area": "Bole" },
+    { "id": "gerji", "name": "Gerji", "area": "Bole" },
+    { "id": "megenagna", "name": "Megenagna", "area": "Yeka" },
+    { "id": "autobis_tera", "name": "Autobis Tera", "area": "Addis Ketema" },
+    { "id": "saris", "name": "Saris", "area": "Akaki Kality" },
+    { "id": "kality", "name": "Kality", "area": "Akaki Kality" },
+    { "id": "entoto", "name": "Entoto", "area": "Gulele" },
+    { "id": "piazza_6_kilo", "name": "6 Kilo (Sidist Kilo)", "area": "Arada" },
+    { "id": "addis_ketema", "name": "Addis Ketema", "area": "Addis Ketema" },
+    { "id": "la_gare", "name": "La Gare", "area": "Kirkos" },
+    { "id": "tewodros", "name": "Tewodros Square", "area": "Arada" }
+  ],
+  "routes": [
+    {
+      "id": "anb-01",
+      "operatorId": "anbessa",
+      "number": "01",
+      "name": "Piassa ↔ Bole",
+      "stops": ["piassa", "meskel", "kazanchis", "megenagna", "bole"],
+      "distanceKm": 8.5,
+      "estimatedMinutes": 45,
+      "frequency": "Every 10–15 min",
+      "notes": "Major north-south corridor through city center"
+    },
+    {
+      "id": "anb-02",
+      "operatorId": "anbessa",
+      "number": "02",
+      "name": "Merkato ↔ Bole Airport",
+      "stops": ["merkato", "autobis_tera", "meskel", "kazanchis", "megenagna", "bole", "bole_airport"],
+      "distanceKm": 14.0,
+      "estimatedMinutes": 70,
+      "frequency": "Every 15–20 min",
+      "notes": "Useful for airport trips from west Addis"
+    },
+    {
+      "id": "anb-03",
+      "operatorId": "anbessa",
+      "number": "03",
+      "name": "Piassa ↔ Kality",
+      "stops": ["piassa", "la_gare", "addis_ketema", "autobis_tera", "saris", "kality"],
+      "distanceKm": 12.0,
+      "estimatedMinutes": 60,
+      "frequency": "Every 12–18 min",
+      "notes": "South-west industrial corridor"
+    },
+    {
+      "id": "anb-04",
+      "operatorId": "anbessa",
+      "number": "04",
+      "name": "Meskel Square ↔ CMC",
+      "stops": ["meskel", "kazanchis", "mexico", "cmc"],
+      "distanceKm": 6.0,
+      "estimatedMinutes": 35,
+      "frequency": "Every 10 min",
+      "notes": "East Addis commuter route"
+    },
+    {
+      "id": "shg-101",
+      "operatorId": "sheger",
+      "number": "101",
+      "name": "Merkato ↔ Summit",
+      "stops": ["merkato", "meskel", "kazanchis", "megenagna", "gerji", "summit"],
+      "distanceKm": 11.0,
+      "estimatedMinutes": 55,
+      "frequency": "Every 8–12 min",
+      "notes": "Sheger express-style service on Bole corridor"
+    },
+    {
+      "id": "shg-102",
+      "operatorId": "sheger",
+      "number": "102",
+      "name": "Piassa ↔ Sar Bet",
+      "stops": ["piassa", "tewodros", "meskel", "la_gare", "sarbet"],
+      "distanceKm": 7.5,
+      "estimatedMinutes": 40,
+      "frequency": "Every 10 min",
+      "notes": "West Addis connection"
+    },
+    {
+      "id": "shg-103",
+      "operatorId": "sheger",
+      "number": "103",
+      "name": "6 Kilo ↔ Bole",
+      "stops": ["piazza_6_kilo", "piassa", "meskel", "kazanchis", "bole"],
+      "distanceKm": 7.0,
+      "estimatedMinutes": 38,
+      "frequency": "Every 12 min",
+      "notes": "University area to Bole"
+    },
+    {
+      "id": "hig-45",
+      "operatorId": "higer",
+      "number": "45",
+      "name": "Merkato ↔ Bole (Minibus)",
+      "stops": ["merkato", "autobis_tera", "meskel", "kazanchis", "megenagna", "bole"],
+      "distanceKm": 10.0,
+      "estimatedMinutes": 50,
+      "frequency": "Very frequent — fills quickly",
+      "notes": "Popular minibus — ask conductor for 'Bole'"
+    },
+    {
+      "id": "hig-72",
+      "operatorId": "higer",
+      "number": "72",
+      "name": "Piassa ↔ Mexico",
+      "stops": ["piassa", "meskel", "kazanchis", "mexico"],
+      "distanceKm": 5.0,
+      "estimatedMinutes": 30,
+      "frequency": "Very frequent",
+      "notes": "Short eastbound hop"
+    },
+    {
+      "id": "hig-88",
+      "operatorId": "higer",
+      "number": "88",
+      "name": "Autobis Tera ↔ CMC",
+      "stops": ["autobis_tera", "addis_ketema", "meskel", "kazanchis", "mexico", "cmc"],
+      "distanceKm": 9.0,
+      "estimatedMinutes": 45,
+      "frequency": "Frequent",
+      "notes": "Cross-city minibus via Meskel"
+    },
+    {
+      "id": "hig-33",
+      "operatorId": "higer",
+      "number": "33",
+      "name": "La Gare ↔ Entoto",
+      "stops": ["la_gare", "piassa", "piazza_6_kilo", "entoto"],
+      "distanceKm": 8.0,
+      "estimatedMinutes": 50,
+      "frequency": "Moderate",
+      "notes": "Hilly route — fare may vary seasonally"
+    },
+    {
+      "id": "hig-19",
+      "operatorId": "higer",
+      "number": "19",
+      "name": "Kality ↔ Meskel Square",
+      "stops": ["kality", "saris", "autobis_tera", "addis_ketema", "meskel"],
+      "distanceKm": 9.5,
+      "estimatedMinutes": 48,
+      "frequency": "Frequent",
+      "notes": "Industrial workers' route"
+    }
+  ]
+}
